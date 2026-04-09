@@ -1,0 +1,25 @@
+body { background: #f3ece4; font-family: serif; color: #4a3728; margin: 0; padding: 20px; }
+.main-wrapper { max-width: 900px; margin: auto; background-color: #a47c5b; }
+
+.top-nav { border-bottom: 2px solid #d4c3b3; padding-bottom: 10px; font-size: 24px; font-weight: bold; }
+.breadcrumb { font-size: 14px; margin: 15px 0; }
+.hero-banner { background: #2b1d12; color: #fff; padding: 30px; border-radius: 5px; margin-bottom: 25px; }
+
+/* Flexbox Card Layout */
+.product-card { 
+    display: flex; 
+    background: #fff; 
+    border: 1px solid #e1d4c7; 
+    border-radius: 10px; 
+    margin-bottom: 20px; 
+    padding: 15px;
+    align-items: center;
+}
+.img-box { width: 200; height: 200; overflow: hidden; border-radius: 5px; background: #eee; }
+
+.img-box img { width: 200px; height: 200px; overflow: hidden; }
+.details { flex: 2; padding: 0 25px; }
+.pricing-zone { flex: 1.5; display: flex; align-items: center; justify-content: flex-end; border-left: 1px solid #eee; padding-left: 20px; gap: 20px; }
+.price-val { font-size: 22px; font-weight: bold; color: #a47c5b; }
+.sub-label { font-size: 11px; margin: 0; color: #8e735b; }
+.view-btn { background: #442a14; color: rgba(105, 30, 30, 0.027); padding: 10px 18px; text-decoration: none; border-radius: 4px; font-weight: bold;font-style: italic; }
